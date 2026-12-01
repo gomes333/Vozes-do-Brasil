@@ -69,16 +69,6 @@ Vozes-do-Brasil/
     └── config.toml     # Tema de cores
 ```
 
-## 🚀 Como executar
-
-**Localmente:**
-
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-**Online:** publique em [share.streamlit.io](https://share.streamlit.io), conectando este repositório e escolhendo o arquivo `app.py`. Depois, cole o link no arquivo `Link para Site.txt`.
 
 ## 🔮 Próximos passos
 
